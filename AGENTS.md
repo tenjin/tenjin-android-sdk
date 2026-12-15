@@ -51,7 +51,7 @@ API changes are not made here: the SDK is built elsewhere and arrives as new art
 ## Gotchas
 
 - **Nothing runs on merge.** There are no workflows, so tags, GitHub Releases and Maven Central publication all happen outside this repo. A PR here can't release anything, and it can't fix a release either.
-- **Changelogs are generated.** Don't hand-edit entries in `RELEASE_NOTES.md` or `CHANGELOG.md`. Each release regenerates both files wholesale, so a fix made here is lost; report changelog errors to Tenjin instead.
+- **Changelogs are generated.** Don't hand-edit entries in `RELEASE_NOTES.md` or `CHANGELOG.md` (maintainers may correct an entry on an open release PR before it merges). Each release regenerates both files wholesale, so a fix made here is lost; report changelog errors to Tenjin instead.
 - **Obfuscated names in `javap` output are not API.** Customers must not depend on them, so docs and samples must not either.
 - **`msa-oaid/supplierconfig.json` is copied verbatim by customers into their `assets/`.** Treat its contents as third-party configuration and don't reformat it. The AAR bundles its own identical `assets/supplierconfig.json`; editing `msa-oaid/` doesn't change it.
 - **There are two PR templates.** `.github/pull_request_template.md` and the root `pull_request_template.md` already differ (headings, an extra release checklist item); mirror content changes in both.
