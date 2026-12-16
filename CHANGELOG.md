@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2.1.1 (2026-12-09)
+
+
+### Bug Fixes
+
+* replay cached events on a dedicated serial executor
+* return a no-op SDK instead of crashing in isolated processes on Android 17
+* write the referral flag off the main thread after connect
+
 ## 2.1.0 (2026-11-24)
 
 
